@@ -1,0 +1,34 @@
+{
+  "_note": "Drafted by Mike (SEO agent) from facts already present in index.html. Confirm flagged fields before relying on this file for further automation.",
+  "name": "Pizzeria Italia NYC",
+  "public_domain": "https://www.pizzaitaliaseaford.com",
+  "order_url": null,
+  "order_url_status": "MISSING - do not fabricate",
+  "_order_url_needs_confirmation": true,
+  "phone": "(516) 939-1717",
+  "phone_tel": "+15169391717",
+  "address": {
+    "street": "593 Bayview Street",
+    "city": "Seaford",
+    "region": "NY",
+    "postal_code": "11783",
+    "country": "US"
+  },
+  "hours": [
+    { "days": "Monday-Thursday", "open": "11:30", "close": "20:30" },
+    { "days": "Friday-Saturday", "open": "11:30", "close": "21:00" },
+    { "days": "Sunday", "open": "11:30", "close": "20:30" }
+  ],
+  "cuisines": ["Pizza", "Italian"],
+  "established": 1977,
+  "served_areas": ["Seaford, NY"],
+  "aggregate_rating": null,
+  "_aggregate_rating_note": "No real rating source in repo and none displayed on page; do not add aggregateRating schema until Liz supplies a real, on-page-visible rating.",
+  "_needs_confirmation": [
+    "order_url",
+    "aggregate_rating",
+    "best_sellers",
+    "specials",
+    "og_image (currently an external hunts.com stock photo unrelated to this restaurant; replaced with site's own hero image, but should be swapped for a real restaurant photo when available)"
+  ]
+}

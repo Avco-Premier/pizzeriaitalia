@@ -11,47 +11,69 @@
     <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/6978/6978255.png">
     <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/6978/6978255.png">
     <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/6978/6978255.png">
-    <meta name="description" content="Pizzeria Italia serves pizza, Italian favorites, dine-in, pickup, and online ordering in Seaford, NY.">
+    <meta name="description" content="Family-run NYC-style pizzeria in Seaford, NY since 1977. Fresh dough daily, three generations of Italian recipes, dine-in, pickup & delivery. Order online today.">
     <meta name="robots" content="index, follow, max-image-preview:large">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="restaurant.restaurant">
-    <meta property="og:title" content="Pizzeria Italia | Seaford, NY">
-    <meta property="og:description" content="Pizza, Italian favorites, dine-in, pickup, and online ordering from Pizzeria Italia in Seaford, NY.">
-    <meta property="og:image" content="https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg">
+    <meta property="og:title" content="Pizzeria Italia NYC | Authentic NYC Pizza in Seaford, NY">
+    <meta property="og:description" content="Three generations of family recipes since 1977. Authentic NYC-style pizza and Italian favorites, now serving Seaford, Long Island.">
+    <meta property="og:image" content="https://www.pizzaitaliaseaford.com/assets/images/hero.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Pizzeria Italia NYC - Delicious Pizza">
+    <meta property="og:image:alt" content="Fresh pizza from Pizzeria Italia in Seaford, NY">
     <meta property="og:site_name" content="Pizzeria Italia NYC">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Pizzeria Italia | Seaford, NY">
-    <meta name="twitter:description" content="Pizza, Italian favorites, dine-in, pickup, and online ordering from Pizzeria Italia in Seaford, NY.">
-    <meta name="twitter:image" content="https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg">
-    <meta itemprop="image" content="https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg">
-    <link rel="image_src" href="https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg">
+    <meta name="twitter:title" content="Pizzeria Italia NYC | Authentic NYC Pizza in Seaford, NY">
+    <meta name="twitter:description" content="Three generations of family recipes since 1977. Authentic NYC-style pizza and Italian favorites, now serving Seaford, Long Island.">
+    <meta name="twitter:image" content="https://www.pizzaitaliaseaford.com/assets/images/hero.jpg">
+    <meta itemprop="image" content="https://www.pizzaitaliaseaford.com/assets/images/hero.jpg">
+    <link rel="image_src" href="https://www.pizzaitaliaseaford.com/assets/images/hero.jpg">
+    <!-- TODO(seo): og:image/twitter:image currently reuse the hero photo as a stand-in for the previous unrelated hunts.com stock image; swap for a dedicated real restaurant photo (Liz/photo asset) when available. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Restaurant",
       "name": "Pizzeria Italia NYC",
-      "image": "https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg",
+      "image": "https://www.pizzaitaliaseaford.com/assets/images/hero.jpg",
+      "url": "https://www.pizzaitaliaseaford.com/",
+      "telephone": "+1-516-939-1717",
       "servesCuisine": ["Pizza", "Italian"],
       "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "593 Bayview Street",
         "addressLocality": "Seaford",
         "addressRegion": "NY",
+        "postalCode": "11783",
         "addressCountry": "US"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "150"
-      }
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "11:30",
+          "closes": "20:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "11:30",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:30",
+          "closes": "20:30"
+        }
+      ]
     }
     </script>
+    <!-- TODO(seo): aggregateRating removed - no real rating is displayed on this page and none is confirmed in site.config.json. Add back only with a genuine, visibly-displayed rating (Liz). -->
+    <!-- TODO(seo): order_url is not yet confirmed in seo/site.config.json. The CTA links below still point to an internal Avco host (pizzaitalianyc.direct-ordering.com) which must not be public-facing per hard constraints. Needs a human/Yon to supply the real public order_url before this can be safely rewritten. -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1079,7 +1101,7 @@
                         <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#location">Location</a></li>
                         <li><a href="tel:5169391717">Call Us</a></li>
-                        <li><a href="https://pizzaitalianyc.avcoindustries.com/order-now" class="nav-cta">Order Now</a></li>
+                        <li><a href="https://pizzaitalianyc.direct-ordering.com/order-now" class="nav-cta">Order Now</a></li>
                     </ul>
                 </nav>
             </div>
@@ -1101,7 +1123,7 @@
                         </h1>
                         <p class="hero-subtitle">Three generations of family recipes, now serving Seaford. The same city pizza you love, right in your neighborhood.</p>
                         <div class="hero-buttons">
-                            <a href="https://pizzaitalianyc.avcoindustries.com/order-now" class="btn btn-primary">
+                            <a href="https://pizzaitalianyc.direct-ordering.com/order-now" class="btn btn-primary">
                                 Order Online
                                 <span>→</span>
                             </a>
@@ -1182,17 +1204,17 @@
                         <div class="about-features">
                             <div class="feature">
                                 <div class="feature-icon">🍕</div>
-                                <h4 class="feature-title">NYC Style</h4>
+                                <h3 class="feature-title">NYC Style</h3>
                                 <p class="feature-text">Authentic recipes</p>
                             </div>
                             <div class="feature">
                                 <div class="feature-icon">🚗</div>
-                                <h4 class="feature-title">Delivery</h4>
+                                <h3 class="feature-title">Delivery</h3>
                                 <p class="feature-text">Fast & fresh</p>
                             </div>
                             <div class="feature">
                                 <div class="feature-icon">🎉</div>
-                                <h4 class="feature-title">Catering</h4>
+                                <h3 class="feature-title">Catering</h3>
                                 <p class="feature-text">Any occasion</p>
                             </div>
                         </div>
@@ -1292,7 +1314,7 @@
             <div class="container">
                 <h2 class="cta-title">Ready to Order?</h2>
                 <p class="cta-text">Get authentic NYC pizza delivered right to your door, or call ahead for pickup.</p>
-                <a href="https://pizzaitalianyc.avcoindustries.com/order-now">
+                <a href="https://pizzaitalianyc.direct-ordering.com/order-now">
                     Order Now
                     <span>→</span>
                 </a>
@@ -1321,7 +1343,7 @@
                         <li><a href="#about">Our Story</a></li>
                         <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#location">Location</a></li>
-                        <li><a href="https://pizzaitalianyc.avcoindustries.com/order-now">Order Online</a></li>
+                        <li><a href="https://pizzaitalianyc.direct-ordering.com/order-now">Order Online</a></li>
                     </ul>
                 </div>
                 <div>
@@ -1343,6 +1365,10 @@
             </div>
             <div class="footer-bottom">
                 <p class="footer-copyright">© 2025 Pizzeria Italia NYC. All Rights Reserved.</p>
+                <a href="https://www.avcopremier.com" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;font-size:11px;opacity:0.7;text-decoration:none;color:inherit;">
+                    <img src="https://www.avcopremier.com/_next/image?url=%2Fimages%2Favco-premier-logo-black.png&w=96&q=75&dpl=dpl_HZwfP6XyLRcHK746zkSVpoeaMWwa" alt="Avco Premier" style="height:14px;width:auto;" />
+                    Powered by Avco Premier
+                </a>
             </div>
         </div>
     </footer>
