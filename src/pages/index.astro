@@ -1,0 +1,5 @@
+---
+import html from '../../index.html?raw';import menus from '../data/catering.json';import CateringCatalog from '../components/CateringCatalog.astro';
+const [before,after]=html.split('<!-- CATERING_MENU -->');
+---
+<Fragment set:html={before}/><CateringCatalog menus={menus}/><Fragment set:html={after}/>

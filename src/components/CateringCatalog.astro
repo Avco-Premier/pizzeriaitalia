@@ -1,0 +1,12 @@
+---
+const {menus}=Astro.props;
+const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
+---
+<section class="catering-catalog" id="catering-menu" aria-labelledby="catering-menu-title">
+ <h2 id="catering-menu-title">Catering menu</h2>
+ <p>Selections and base prices from each restaurant’s direct ordering menu, retrieved December 8, 2026. Sizes, options and availability may affect your order. Confirm current prices, portions and advance notice with your location.</p>
+ {menus.map(m=><section class="location-catering"><h3>{m.location}</h3><p><a href={m.order}>Choose options &amp; order →</a> · <a href={'tel:'+m.phone.replace(/[^+0-9]/g,'')}>{m.phone}</a></p>{m.categories.map(c=><section><h4>{c.name}</h4><div class="catering-items">{c.items.map(i=><article data-catering-item><h5>{i.name}</h5>{i.description&&<p>{i.description}</p>}<dl>{i.prices.map(p=><div><dt>{p.label}</dt><dd>{money(p.price)}</dd></div>)}</dl>{i.unavailable&&<p>Currently unavailable. Call to confirm.</p>}</article>)}</div></section>)}</section>)}
+</section>
+<style is:inline>
+.catering-catalog{max-width:1200px;margin:auto;padding:60px 24px;scroll-margin-top:100px}.catering-catalog>p{max-width:850px;line-height:1.75}.catering-catalog h2{font-size:clamp(30px,4vw,48px);margin:12px 0 24px}.location-catering{margin:40px 0}.location-catering>h3{font-size:28px}.location-catering h4{font-size:23px;margin:32px 0 12px}.catering-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}.catering-items article{padding:24px 0;border-top:1px solid currentColor;min-width:0}.catering-items h5{font-weight:600;line-height:1.4;font-size:20px;margin:0 0 12px}.catering-items p{line-height:1.65}.catering-items dl>div{display:flex;justify-content:space-between;gap:16px;padding:5px 0}.catering-items dd{margin:0;white-space:nowrap}.catering-items dt{overflow-wrap:anywhere}.location-catering>p a{display:inline-flex;align-items:center;min-height:48px;text-decoration:underline}@media(max-width:650px){.catering-items{grid-template-columns:1fr}}
+</style>
